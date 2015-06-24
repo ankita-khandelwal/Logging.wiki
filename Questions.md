@@ -4,4 +4,8 @@ I was looking up log4j and was wondering if we even need this as a separate proj
 
 We could do this, create this as a wrapper project that encapsulates log4j and possibly we can extend further when/if needed ?  
 
-we could stick to log4j naming conventions and so in the long run, if we dont need this we can easily pull it out ?  
+we could stick to log4j naming conventions and so in the long run, if we dont need this we can easily pull it out ?   
+
+We want to add app name along with the class name which will be directly added in the log4j config file and more which we can add later as we feel the need.  
+
+Example - http://alvinalexander.com/java/jwarehouse/jakarta-log4j-1.2.8/examples/subclass/MyLogger.java.shtml   
