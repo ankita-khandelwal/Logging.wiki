@@ -23,7 +23,9 @@ hmm..So this is what I was looking for -
     ...
     }
 
-The class implementing this will extend Logger from log4j.
-Why we are doing this - We want to add app name along with the class name which will be directly added in the log4j config file and more which we can add later as we feel the need.
+The class implementing this will extend Logger from log4j.  
+
+Why we are doing this - We want to add app name along with the class name which will be directly added in the log4j config file and more which we can add later as we feel the need.  
+
 Example - http://alvinalexander.com/java/jwarehouse/jakarta-log4j-1.2.8/examples/subclass/MyLogger.java.shtml
 
