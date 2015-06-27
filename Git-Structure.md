@@ -66,18 +66,18 @@ This should be done regularly at all reasonable break points
 3. Do not merge this back to the originating branch
 4. Never use rebase
 
-### Completing a story
-When implementation of the new feature is complete
-1. Stabilize your local branch
-2. Update local branch
-3. Resolve all conflicts
-4. Perform compile and test
-5. Test on deployment platform
-6. If qa has been spawned:
-* Synchronize local branch with qa
-7. If qa has not been spawned:
-* Synchronize local branch with development
-8. If any further commits are merged during synchronization, go to step 3
+### Completing a story  
+When implementation of the new feature is complete  
+1. Stabilize your local branch  
+2. Update local branch  
+3. Resolve all conflicts  
+4. Perform compile and test  
+5. Test on deployment platform  
+6. If qa has been spawned:  
+* Synchronize local branch with qa  
+7. If qa has not been spawned:  
+* Synchronize local branch with development  
+8. If any further commits are merged during synchronization, go to step 3  
 
 ## How to fix a bug
 1. If qa has been spawned:
