@@ -52,10 +52,10 @@ Test the stabilized common code
 
 ### Coordinate partial features with other developers
 If there is a need to coordinate a feature with other developers
-1. Stabilize your local branch as much as possible
-2. Test the stabilized code
-3. Synchronize local branch with development
-4. When done, revert the merge with development commit to prevent corruption from non-deliverable changes
+1. Stabilize your local branch as much as possible  
+2. Test the stabilized code  
+3. Synchronize local branch with development  
+4. When done, revert the merge with development commit to prevent corruption from non-deliverable changes  
 
 ### Updating local branch
 This should be done regularly at all reasonable break points
