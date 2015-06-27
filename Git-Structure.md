@@ -19,9 +19,9 @@ A Tag is saved by the build server automatically whenever a nightly (internal re
 # Branches
 
 The following branches are used in each repo:
-1. master contains only field releases
-2. development contains a mostly stable superset of delivered features
-3. qa contains the stable set of delivered features
+1. master contains only field releases  
+2. development contains a mostly stable superset of delivered features  
+3. qa contains the stable set of delivered features  
 
 # Developer Task Threads
 ## How to synchronize branches
