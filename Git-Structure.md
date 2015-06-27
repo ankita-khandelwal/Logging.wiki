@@ -44,21 +44,21 @@ Do not commit this local branch
 [edit]First steps / common changes
 If the task requires common code changes / interfaces to other developers
 Define all interfaces and common changes, performing minimal necessary implementation to stabilize them
-Test the stabilized common code
+Test the stabilized common code  
 1. If qa has been spawned:
 * Synchronize local branch with qa
 2. If qa has not been spawned:
 * Synchronize local branch with development
 
 ### Coordinate partial features with other developers
-If there is a need to coordinate a feature with other developers
+If there is a need to coordinate a feature with other developers  
 1. Stabilize your local branch as much as possible  
 2. Test the stabilized code  
 3. Synchronize local branch with development  
 4. When done, revert the merge with development commit to prevent corruption from non-deliverable changes  
 
 ### Updating local branch
-This should be done regularly at all reasonable break points
+This should be done regularly at all reasonable break points  
 1. If qa has been spawned:
 * Merge from qa to local branch
 2. If qa has not been spawned:
